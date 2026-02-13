@@ -1,0 +1,166 @@
+/* ======================
+   GLOBAL
+====================== */
+body {
+	font-family: 'Varela Round', sans-serif;
+	background-color: #f7f7f7;
+	color: #333;
+}
+
+/* ======================
+   NAVBAR
+====================== */
+.navbar {
+	background: #fff;
+	box-shadow: rgba(0, 0, 0, 0.09) 0 2px 0;
+	padding: 10px 16px;
+}
+
+.navbar .navbar-brand {
+	font-weight: bold;
+	letter-spacing: -1px;
+	font-size: 20px;
+	color: #dd5638 !important;
+}
+
+.navbar-light .navbar-nav .nav-link {
+	color: #555;
+	font-weight: 500;
+}
+
+.navbar-light .navbar-nav .active > .nav-link {
+	color: #435d7d;
+}
+
+/* ======================
+   CARDS
+====================== */
+.card {
+	border: none;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-title {
+	color: #fff;
+	background: #435d7d;
+	padding: 16px 20px;
+	margin: 0;
+	font-size: 18px;
+	font-weight: 600;
+}
+
+/* ======================
+   TABLE (HOME PAGE)
+====================== */
+.table {
+	background-color: #fff;
+}
+
+.table thead th {
+	background-color: #f1f1f1;
+	font-weight: 600;
+	color: #555;
+	border-bottom: 2px solid #dee2e6;
+}
+
+.table td {
+	vertical-align: middle;
+}
+
+/* ======================
+   BUTTONS
+====================== */
+.btn {
+	border-radius: 6px;
+	font-size: 14px;
+}
+
+.btn-success {
+	background-color: #28a745;
+	border: none;
+}
+
+.btn-info {
+	background-color: #17a2b8;
+	border: none;
+	color: #fff;
+}
+
+.btn-danger {
+	background-color: #dc3545;
+	border: none;
+}
+
+.btn-secondary {
+	background-color: #6c757d;
+	border: none;
+}
+
+.btn:hover {
+	opacity: 0.9;
+}
+
+/* Circle buttons (Home actions) */
+.btn-circle {
+	width: 30px;
+	height: 30px;
+	padding: 6px 0;
+	text-align: center;
+	font-size: 12px;
+	line-height: 1.4;
+	border-radius: 50%;
+}
+
+/* ======================
+   FORMS (ADD / UPDATE)
+====================== */
+.form-group label {
+	font-weight: 600;
+	color: #555;
+}
+
+.form-control {
+	border-radius: 6px;
+	box-shadow: none;
+}
+
+.form-control:focus {
+	border-color: #435d7d;
+	box-shadow: 0 0 0 0.1rem rgba(67, 93, 125, 0.25);
+}
+
+/* Show contact page text */
+.form-control-plaintext {
+	font-size: 15px;
+	color: #333;
+	padding-top: 6px;
+}
+
+/* ======================
+   FOOTER
+====================== */
+.footer {
+	background-color: #435d7d;
+	color: #f7f7f7;
+	padding: 15px 0;
+	margin-top: 40px;
+}
+
+.footer a {
+	color: #d9d9d9;
+	text-decoration: none;
+}
+
+.footer a:hover {
+	color: #fff;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+@media (max-width: 768px) {
+	.card-title {
+		font-size: 16px;
+	}
+}
